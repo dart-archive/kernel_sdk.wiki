@@ -18,6 +18,14 @@ $ ssh-add ~/.ssh/github_private_key
 
 ## Source checkout
 
+When upgrading from an GoB checkout, please just add a new remote (e.g. `github`) and fetch:
+```
+cd sdk
+git remote add github https://github.com/dart-lang/kernel_sdk.git
+git fetch github
+```
+
+A fresh checkout can be made with these steps:
 ```
 mkdir kernel-sdk
 cd kernel-sdk
