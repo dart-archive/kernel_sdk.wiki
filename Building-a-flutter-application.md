@@ -18,7 +18,7 @@ rm bin/cache/flutter_tools.s*
 
 ### Get a flutter-engine checkout (including kernel_sdk/rasta/kernel checkouts)
 
-Please follow the instructions at [flutter/engine/CONTRIBUTING.md](https://github.com/flutter/engine/blob/master/CONTRIBUTING.md))
+Please follow the instructions at [flutter/engine/CONTRIBUTING.md](https://github.com/flutter/engine/blob/master/CONTRIBUTING.md)
 
 Afterwards checkout the commit 2ee12a847fdebf9a65c856117061240c53f69d48 (to avoid any version mismatches between the repositories).
 
