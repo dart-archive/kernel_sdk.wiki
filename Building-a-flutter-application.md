@@ -1,8 +1,6 @@
 **TODO/FIXME: We should simplify this a lot!**
 
 
-In order to build a flutter application one needs several checkouts.
-
 ## Get the source checkouts
 
 ### Get a flutter checkout
