@@ -9,7 +9,7 @@ Please follow the instructions at [flutter/flutter/CONTRIBUTING.md](https://gith
 
 Afterwards checkout the commit 4c93831136d4a9bb25337153308f6fa2c82ee094 (to avoid any version mismatches between the repositories).
 
-Afterwards apply [cl/474687013](https://chromereviews.googleplex.com/474687013/) and change the local paths to match your own.
+Afterwards apply [cl/474687013](https://chromereviews.googleplex.com/474687013/).
 
 When editing the `flutter_tools` sources one needs to clear the cached snapshots:
 ```
