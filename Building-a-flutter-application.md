@@ -37,7 +37,9 @@ flutter-engine-gclient/src/dart $ git fetch github
 flutter-engine-gclient/src/dart $ git checkout github/continuations -b continuations
 ```
 
-Afterwards apply [cl/474697014](https://chromereviews.googleplex.com/474697014) and run `gclient sync`.
+Back in the `src` directory apply [cl/474697014](https://chromereviews.googleplex.com/474697014) and run `gclient sync`.
+
+Afterwards apply a similar patch [cl/2165543002](https://codereview.chromium.org/2165543002/) to `flutter-engine-gclient/src/dart/third_party/rasta`.
 
 Afterwards do this:
 ```
@@ -49,7 +51,6 @@ flutter-engine-gclient/src/dart/third_party/kernel $ pub get
 flutter-engine-gclient/src/dart/third_party/kernel $ cd ..
 flutter-engine-gclient/src/dart/third_party $ ln -s <path-to-flutter-checkout> flutter
 ```
-Afterwards apply a similar patch to [cl/2165543002](https://codereview.chromium.org/2165543002/) to `flutter-engine-gclient/src/dart/third_party/rasta`.
 
 ## Build the local flutter engine
 
@@ -58,5 +59,5 @@ Please follow the instructions at [flutter/engine/CONTRIBUTING.md](https://githu
 ## Build the flutter app
 
 ```
-flutter/examples/flutter_gallery $ ../../bin/flutter --local-engine-src-path=<path-to-flutter-engine-src> --local-engine=android_release -v apk
+flutter/examples/flutter_gallery $ ../../bin/flutter --local-engine-src-path=<path-to-flutter-engine-src> --local-engine=android_release -v build apk
 ```
