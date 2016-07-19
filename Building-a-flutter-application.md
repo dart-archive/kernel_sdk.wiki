@@ -33,6 +33,7 @@ Afterwards add a new remote to the `dart-lang/kernel_sdk` repository:
 ```
 flutter-engine-gclient $ cd src/dart
 flutter-engine-gclient/src/dart $ git remote add github https://github.com/dart-lang/kernel_sdk.git
+flutter-engine-gclient/src/dart $ git fetch github
 flutter-engine-gclient/src/dart $ git checkout github/continuations -b continuations
 ```
 
