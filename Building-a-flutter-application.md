@@ -42,7 +42,7 @@ flutter-engine-gclient/src/dart/third_party/kernel $ pub get
 flutter-engine-gclient/src/dart/third_party/kernel $ cd ..
 flutter-engine-gclient/src/dart/third_party $ ln -s <path-to-flutter-checkout> flutter
 ```
-
+Afterwards apply a similar patch to [cl/2165543002](https://codereview.chromium.org/2165543002/) to `flutter-engine-gclient/src/dart/third_party/rasta`.
 
 ## Build the local flutter engine
 
