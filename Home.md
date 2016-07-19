@@ -47,7 +47,7 @@ In order to build the DartVM and use it for running tests one needs to build the
 
 There two sets of tests to run (checked-in dill files and normal dart tests). Both of these can be run in JITed mode or in precompilation mode.
 
-In all cases it is possible to run additional *kernel2kernel* transformations by using the `--kernel-transformers=treeshaker:/path/to/.sh` command line flag (use `--compiler=ir2ir` instead of `--compiler=none` if necessary).
+In all cases it is possible to run additional *kernel2kernel* transformers by using the `--kernel-transformers=mytransformer:/path/to/mytransformer.sh` command line flag (use `--compiler=ir2ir` instead of `--compiler=none` if necessary).
 
 ### Running the dill test suite (checked-in dill files)
 
