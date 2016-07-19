@@ -16,6 +16,12 @@ When editing the `flutter_tools` sources one needs to clear the cached snapshots
 rm bin/cache/flutter_tools.s*
 ```
 
+Alternatively you need to set `FLUTTER_DEV` environment variable that forces flutter tools to use source instead of snapshots 
+
+```
+export FLUTTER_DEV=1
+```` 
+
 ### Get a flutter-engine checkout (including kernel_sdk/rasta/kernel checkouts)
 
 Please follow the instructions at [flutter/engine/CONTRIBUTING.md](https://github.com/flutter/engine/blob/master/CONTRIBUTING.md)
