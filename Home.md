@@ -40,7 +40,10 @@ gclient sync
 In order to build the DartVM and use it for running tests one needs to build the runtime/dart_precompiled_runtime targets (which includes the `dart` binary (used for JITed mode) and `gen_snapshot`/`dart_precompiled_runtime` binaries (used for precompilation))
 
 ```
+# Linux:
 ./tools/build.py --mode=debug --arch=x64 runtime dart_precompiled_runtime
+# Mac:
+./tools/build.py --mode=debug --arch=x64 runtime runtime_precompiled
 ```
 
 ## Running tests
