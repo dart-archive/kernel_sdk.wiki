@@ -28,7 +28,7 @@ Afterwards add a new remote to the `dart-lang/kernel_sdk` repository:
 flutter-engine-gclient $ cd src/dart
 flutter-engine-gclient/src/dart $ git remote add github https://github.com/dart-lang/kernel_sdk.git
 flutter-engine-gclient/src/dart $ git fetch github
-flutter-engine-gclient/src/dart $ git checkout github/continuations -b continuations
+flutter-engine-gclient/src/dart $ git checkout github/aot -b aot
 ```
 
 Back in the `src` directory apply [cl/474697014](https://chromereviews.googleplex.com/474697014) and run `gclient sync`.
