@@ -55,3 +55,24 @@ Please follow the instructions at [flutter/engine/CONTRIBUTING.md](https://githu
 ```
 flutter/examples/flutter_gallery $ ../../bin/flutter --local-engine-src-path=<path-to-flutter-engine-src> --local-engine=android_release -v build apk
 ```
+
+
+## Use type propagation information
+
+Patch in the version of kernel in the **flutter engine checkout**
+```
+# Get patch from https://chromereviews.googleplex.com/488597013/
+flutter-engine-gclient/src/dart/third_party/kernel $ git cl patch 488597013
+```
+
+Patch the **flutter checkout** to use type inferencing:
+```
+# Get patch from https://chromereviews.googleplex.com/486047013/
+flutter $ git cl patch 486047013
+```
+
+### Dump type information and view it
+
+```
+flutter/examples/flutter_gallery $ <path-to-flutter-engine-checkout>/src/dart/third_party/kernel/bin/dump.dart lib/main.transformed.inferred.dill lib/main.transformed.inferred.dill.txt
+```
