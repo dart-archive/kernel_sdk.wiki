@@ -75,4 +75,5 @@ flutter $ git cl patch 486047013
 
 ```
 flutter/examples/flutter_gallery $ <path-to-flutter-engine-checkout>/src/dart/third_party/kernel/bin/dump.dart lib/main.transformed.inferred.dill lib/main.transformed.inferred.dill.txt
+flutter/examples/flutter_gallery $ vim lib/main.transformed.inferred.dill.txt
 ```
