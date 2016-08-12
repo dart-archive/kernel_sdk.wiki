@@ -7,7 +7,8 @@
 
 Please follow the instructions at [flutter/flutter/CONTRIBUTING.md](https://github.com/flutter/flutter/blob/master/CONTRIBUTING.md).
 
-Afterwards checkout the commit 996a59aaa027fbf475fb9f73688903804683bfdd (to avoid any version mismatches between the repositories).
+
+Afterwards in `src/flutter` checkout the commit 996a59aaa027fbf475fb9f73688903804683bfdd (to avoid any version mismatches between the repositories).
 
 Afterwards apply [cl/491677013](https://chromereviews.googleplex.com/491677013/).
 
