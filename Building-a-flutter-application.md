@@ -12,7 +12,8 @@ Afterwards checkout the commit 996a59aaa027fbf475fb9f73688903804683bfdd (to avoi
 
 Afterwards apply [cl/491677013](https://chromereviews.googleplex.com/491677013/).  You can do this via:
 ```
-wget https://chromereviews.googleplex.com/download/issue491677013_1.diff && patch -p1 < issue491677013_1.diff
+wget https://chromereviews.googleplex.com/download/issue491677013_1.diff
+patch -p1 < issue491677013_1.diff
 ```
 
 When editing the `flutter_tools` sources one needs to clear the cached snapshots:
