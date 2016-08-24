@@ -8,9 +8,12 @@
 Please follow the instructions at [flutter/flutter/CONTRIBUTING.md](https://github.com/flutter/flutter/blob/master/CONTRIBUTING.md).
 
 
-Afterwards in `src/flutter` checkout the commit 996a59aaa027fbf475fb9f73688903804683bfdd (to avoid any version mismatches between the repositories).
+Afterwards checkout the commit 996a59aaa027fbf475fb9f73688903804683bfdd (to avoid any version mismatches between the repositories).
 
-Afterwards apply [cl/491677013](https://chromereviews.googleplex.com/491677013/).
+Afterwards apply [cl/491677013](https://chromereviews.googleplex.com/491677013/).  You can do this via:
+```
+wget https://chromereviews.googleplex.com/download/issue491677013_1.diff && patch -p1 < issue491677013_1.diff
+```
 
 When editing the `flutter_tools` sources one needs to clear the cached snapshots:
 ```
