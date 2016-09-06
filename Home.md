@@ -54,14 +54,14 @@ In all cases it is possible to run additional *kernel2kernel* transformers by us
 
 ### Running the dill test suite (checked-in dill files)
 
-Run the checked in dill tests in JITed mode:
+Run the tests with `dartk` in JITed mode:
 ```
-./tools/test.py -mdebug -ax64 --compiler=none --runtime=vm dill
+./tools/test.py -mdebug -ax64 --compiler=dartk --runtime=vm dill language co19
 ```
 
-Run the checked in dill tests in precompilation mode:
+Run the tests with `dartk` in precompilation mode:
 ```
-./tools/test.py -mdebug -ax64 --compiler=precompiler --runtime=dart_precompiled dill
+./tools/test.py -mdebug -ax64 --compiler=dartkp --runtime=dart_precompiled dill language co19
 ```
 
 ### Running normal test suites (dart files)
