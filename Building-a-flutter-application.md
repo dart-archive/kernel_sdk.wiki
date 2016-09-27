@@ -51,6 +51,8 @@ flutter-engine-gclient/src/dart/third_party $ ln -s <path-to-flutter-checkout> f
 
 Please follow the instructions at [flutter/engine/CONTRIBUTING.md](https://github.com/flutter/engine/blob/master/CONTRIBUTING.md) to build `android_release` configuration.
 
+It might be necessary to also build the `generate_patched_sdk` target with ninja.
+
 ## Build the flutter app
 
 ```
