@@ -10,7 +10,7 @@ Please follow the instructions at [flutter/flutter/CONTRIBUTING.md](https://gith
 
 Afterwards checkout the commit `996a59aaa027fbf475fb9f73688903804683bfdd` (to avoid any version mismatches between the repositories).
 
-Afterwards apply [cl/491677013](https://chromereviews.googleplex.com/491677013/).
+Afterwards apply [cl/516857013](https://chromereviews.googleplex.com/516857013).
 
 When editing the `flutter_tools` sources one needs to clear the cached snapshots:
 ```
@@ -34,17 +34,10 @@ flutter-engine-gclient/src/dart $ git checkout github/aot -b aot
 
 Back in the `src/flutter` directory apply [cl/487877015](https://chromereviews.googleplex.com/487877015) and run `gclient sync`.
 
-Afterwards apply a similar patch [cl/2165543002](https://codereview.chromium.org/2165543002/) to `flutter-engine-gclient/src/dart/third_party/rasta`.
-
 Afterwards do this:
 ```
-flutter-engine-gclient/src/dart/third_party/rasta $ git submodule update --init
-flutter-engine-gclient/src/dart/third_party/rasta $ vim flutter/flutter.platform
-<edit last line to match your paths>
-flutter-engine-gclient/src/dart/third_party/rasta $ cd ../kernel
 flutter-engine-gclient/src/dart/third_party/kernel $ pub get
 flutter-engine-gclient/src/dart/third_party/kernel $ cd ..
-flutter-engine-gclient/src/dart/third_party $ ln -s <path-to-flutter-checkout> flutter
 ```
 
 ## Build the local flutter engine
