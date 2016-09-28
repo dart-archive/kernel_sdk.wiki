@@ -68,7 +68,7 @@ Run the tests with `dartk` in precompilation mode:
 
 ```
 edit tests/dill/unsorted/testname_test.dart
-./tests/dill/compile_with_rasta.sh tests/dill/unsorted/testname_test.dart
+./tests/dill/compile.sh tests/dill/unsorted/testname_test.dart
 git add tests/dill/unsorted/testname_test.{dart,dill}
 ```
 
