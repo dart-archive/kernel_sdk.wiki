@@ -48,11 +48,7 @@ In order to build the DartVM and use it for running tests one needs to build the
 
 ## Running tests
 
-There two sets of tests to run (checked-in dill files and normal dart tests). Both of these can be run in JITed mode or in precompilation mode.
-
-In all cases it is possible to run additional *kernel2kernel* transformers by using the `--kernel-transformers=mytransformer:/path/to/mytransformer.sh` command line flag (use `--compiler=ir2ir` instead of `--compiler=none` if necessary).
-
-### Running the dill test suite (checked-in dill files)
+### Running the tests
 
 Run the tests with `dartk` in JITed mode:
 ```
@@ -64,16 +60,13 @@ Run the tests with `dartk` in precompilation mode:
 ./tools/test.py -mdebug -ax64 --compiler=dartkp --runtime=dart_precompiled dill language co19
 ```
 
+### Running (additional) kernel transformers.
+
+One can run *kernel2kernel* transformers by using the `--kernel-transformers=mytransformer:/path/to/mytransformer.sh` command line flag.
+
 # Adding a new hand-written test to the dill test suite
 
 ```
 edit tests/dill/unsorted/testname_test.dart
-./tests/dill/compile.sh tests/dill/unsorted/testname_test.dart
-git add tests/dill/unsorted/testname_test.{dart,dill}
-```
-
-Running the test in the AOT and precompiled configurations:
-```
-./tools/test.py -mdebug -ax64 dill/unsorted/testname
-./tools/test.py -mdebug -ax64 -cprecompiler -rdart_precompiled dill/unsorted/testname
+git add tests/dill/unsorted/testname_test.dart
 ```
