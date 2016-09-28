@@ -64,18 +64,6 @@ Run the tests with `dartk` in precompilation mode:
 ./tools/test.py -mdebug -ax64 --compiler=dartkp --runtime=dart_precompiled dill language co19
 ```
 
-### Running normal test suites (dart files)
-
-Run normal dart tests in JITed mode:
-```
-./tools/test.py -mdebug -ax64 --compiler=rasta --runtime=vm <co19/language/...>
-```
-
-Run normal dart tests in precompilation mode:
-```
-./tools/test.py -mdebug -ax64 --compiler=rastap --runtime=dart_precompiled <co19/language/...>
-```
-
 # Adding a new hand-written test to the dill test suite
 
 ```
