@@ -1,6 +1,3 @@
-**TODO/FIXME: We should simplify this a lot!**
-
-
 ## Get the source checkouts
 
 ### Get a flutter checkout
