@@ -7,38 +7,18 @@
 
 Please follow the instructions at [flutter/flutter/CONTRIBUTING.md](https://github.com/flutter/flutter/blob/master/CONTRIBUTING.md).
 
-
-Afterwards checkout the commit `996a59aaa027fbf475fb9f73688903804683bfdd` (to avoid any version mismatches between the repositories).
-
-Afterwards apply [cl/516857013](https://chromereviews.googleplex.com/516857013).
+Afterwards apply [cl/2541483002](https://codereview.chromium.org/2541483002).
 
 When editing the `flutter_tools` sources one needs to clear the cached snapshots:
 ```
 rm bin/cache/flutter_tools.s*
 ```
 
-### Get a flutter-engine checkout (including kernel_sdk/rasta/kernel checkouts)
+### Get a flutter-engine checkout
 
 Please follow the instructions at [flutter/engine/CONTRIBUTING.md](https://github.com/flutter/engine/blob/master/CONTRIBUTING.md)
 
-Afterwards cd to the `flutter` subdirectory of your engine repository and checkout the commit `d07eb002dfa29552b3714924984e954089b4e055` (to avoid any version mismatches between the repositories).
-
-Afterwards add a new remote to the `dart-lang/kernel_sdk` repository:
-
-```
-flutter-engine-gclient $ cd src/dart
-flutter-engine-gclient/src/dart $ git remote add github https://github.com/dart-lang/kernel_sdk.git
-flutter-engine-gclient/src/dart $ git fetch github
-flutter-engine-gclient/src/dart $ git checkout github/aot -b aot
-```
-
-Back in the `src/flutter` directory apply [cl/487877015](https://chromereviews.googleplex.com/487877015) and run `gclient sync`.
-
-Afterwards do this:
-```
-flutter-engine-gclient/src/dart/third_party/kernel $ pub get
-flutter-engine-gclient/src/dart/third_party/kernel $ cd ..
-```
+Afterwards cd to the `flutter` subdirectory and apply [cl/2533293002](https://codereview.chromium.org/2533293002/) and run `gclient sync`.
 
 ## Build the local flutter engine
 
